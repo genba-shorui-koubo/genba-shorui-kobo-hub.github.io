@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://isoami2527-hub.github.io/sitemap.xml
