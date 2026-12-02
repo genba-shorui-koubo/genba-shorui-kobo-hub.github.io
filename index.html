@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>施工計画書 ひな形（Excel）記入例つき｜公共建築工事 総合・工種別・解体｜現場書類工房</title>
+<meta name="description" content="公共建築工事の施工計画書のExcelひな形。総合施工計画書・解体工事・工種別（標準仕様書 令和7年版 3〜23章の全21本）。記入例がすべて埋まっていて、消して直すだけ。根拠条項つき・黒一色。">
+<link rel="canonical" href="https://isoami2527-hub.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="施工計画書 ひな形（Excel）記入例つき｜現場書類工房">
+<meta property="og:description" content="総合・解体・工種別（標仕3〜23章）全23本。記入例が全部埋まったExcelひな形。">
+<meta property="og:url" content="https://isoami2527-hub.github.io/">
+<meta name="twitter:card" content="summary">
+<style>
+:root{--ink:#111;--sub:#555;--line:#d6d6d6;--bg:#fafaf8;--paper:#fff;--y:#f5c400}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;color:var(--ink);background:var(--bg);line-height:1.85;font-size:16px}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.stripe{height:12px;background:repeating-linear-gradient(-45deg,#111 0 12px,var(--y) 12px 24px)}
+header{background:var(--paper);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px;flex-wrap:wrap}
+.brand{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-weight:700;font-size:17px;letter-spacing:.06em;text-decoration:none}
+nav{display:flex;gap:18px;font-size:14px;flex-wrap:wrap}
+nav a{text-decoration:none}
+.hero{background:var(--paper);border-bottom:1px solid var(--line);padding:56px 0 48px}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:clamp(28px,4.4vw,44px);line-height:1.35}
+.hero p.lead{margin-top:18px;font-size:17px;color:#333;max-width:40em}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:12px;margin-top:28px}
+.stats div{border:1.5px solid var(--ink);background:var(--paper);padding:12px 16px}
+.stats b{display:block;font-size:26px;font-family:"Hiragino Mincho ProN","Yu Mincho",serif}
+.stats span{font-size:13.5px;color:var(--sub)}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+h2{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:clamp(22px,3vw,28px);margin-bottom:20px;line-height:1.45}
+h3{font-size:17px;line-height:1.55}
+.big{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);padding:22px;display:flex;flex-direction:column;gap:8px}
+.card .pr{font-size:22px;font-weight:700;font-family:"Hiragino Mincho ProN","Yu Mincho",serif}
+.card ul{padding-left:1.2em;font-size:14.5px;color:#333}
+.btn{display:inline-block;margin-top:auto;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;text-align:center}
+.btn:hover{opacity:.85}
+.klist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px}
+.klist a{display:grid;grid-template-columns:1fr auto;gap:2px 10px;background:var(--paper);border:1px solid var(--line);padding:14px 16px;text-decoration:none;align-content:start}
+.klist a:hover{border-color:var(--ink)}
+.klist .ch{font-size:13px;color:var(--sub)}
+.klist .p{font-weight:700;white-space:nowrap}
+.klist h3{grid-column:1/-1;font-size:16px}
+.klist small{grid-column:1/-1;font-size:13.5px;color:#444;line-height:1.6}
+.steps{counter-reset:s;list-style:none;display:grid;gap:14px}
+.steps li{counter-increment:s;background:var(--paper);border:1px solid var(--line);padding:16px 18px 16px 60px;position:relative}
+.steps li:before{content:counter(s);position:absolute;left:18px;top:12px;font-size:26px;font-weight:700;font-family:"Hiragino Mincho ProN","Yu Mincho",serif}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px}
+.cols p,.guide p{color:#333}
+.guide h3{margin-top:22px;margin-bottom:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--paper);font-size:14.5px}
+th,td{border:1px solid var(--line);padding:8px 12px;text-align:left;vertical-align:top}
+th{background:#f1f1ee;white-space:nowrap}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{cursor:pointer;font-weight:700}
+.faq p{margin-top:8px;color:#333}
+footer{padding:36px 0 56px;font-size:13px;color:var(--sub)}
+footer p+p{margin-top:6px}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "現場書類工房", "url": "https://isoami2527-hub.github.io/"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "国・都道府県・市町村、どの発注者の工事でも使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "使えます。公共建築工事標準仕様書と全国共通の法令で作成しています。提出時期や様式名は【　】の部分を発注者の提出書類一覧に合わせて書き換えてください。"}}, {"@type": "Question", "name": "マクロは入っていますか？", "acceptedAnswer": {"@type": "Answer", "text": "入っていません。Excel 2016 以降／Microsoft 365 で開けます。"}}]}]}
+</script>
+</head>
+<body>
+<div class="stripe"></div>
+<header><div class="wrap">
+  <a class="brand" href="https://isoami2527-hub.github.io/">現場書類工房</a>
+  <nav><a href="#total">総合</a><a href="#kousyu">工種別21本</a><a href="#kaitai">解体</a><a href="#guide">書き方</a><a href="#faq">よくある質問</a></nav>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <h1>施工計画書のひな形（Excel）<br>記入例が全部埋まっています。</h1>
+  <p class="lead">国・都道府県・市町村の公共建築工事向け。公共建築工事標準仕様書（令和7年版）の条項を根拠欄に書いた、施工計画書のExcelひな形です。現場に合わない行を消し、【　】を書き換えるだけで、監督職員に出せる計画書になります。</p>
+  <div class="stats">
+    <div><b>23本</b><span>総合・解体・工種別</span></div>
+    <div><b>3〜23章</b><span>標仕の工種をすべて</span></div>
+    <div><b>¥1,980〜</b><span>noteでカード・PayPay決済</span></div>
+    <div><b>黒一色</b><span>そのまま白黒印刷・PDF</span></div>
+  </div>
+</div></div>
+
+<section id="total"><div class="wrap">
+  <h2>総合施工計画書・解体工事施工計画書</h2>
+  <div class="big">
+    <div class="card">
+      <span class="ch" style="font-size:13px;color:var(--sub)">建築・新築／公共工事 全国版</span>
+      <h3>総合施工計画書ひな形</h3>
+      <ul><li>全14章＋別紙（計画工程表・施工体制表・緊急連絡体制表）</li><li>指摘されやすいポイント集20項目</li><li>熱中症対策の義務化・足場点検者の指名・建設発生土の搬出先確認を反映</li></ul>
+      <div class="pr">¥2,980</div>
+      <a class="btn" href="https://note.com/brainy_wren7010/n/n1a0c0de21e2f">noteで見る・購入する</a>
+    </div>
+    <div class="card" id="kaitai">
+      <span class="ch" style="font-size:13px;color:var(--sub)">建築物の解体工事／公共工事 全国版</span>
+      <h3>解体工事施工計画書ひな形</h3>
+      <ul><li>石綿の事前調査・フロン・PCB・建設リサイクル法に対応</li><li>廃棄物処理計画表は数量を入れると自動計算</li><li>指摘ポイント集（解体版20項目）つき</li></ul>
+      <div class="pr">¥2,980</div>
+      <a class="btn" href="https://note.com/brainy_wren7010/n/n79f3013d0258">noteで見る・購入する</a>
+    </div>
+  </div>
+</div></section>
+
+<section id="kousyu"><div class="wrap">
+  <h2>工種別施工計画書ひな形（標仕3〜23章 全21本）</h2>
+  <p style="margin:-6px 0 20px;color:#333">1章1本のExcel。どれも「工事概要〜提出書類・記録」の11章＋品質管理表＋工程表＋指摘ポイント集つき。記入例は小学校校舎増築（RC造2階）で統一しています。各¥1,980。</p>
+  <div class="klist">
+    <a href="https://note.com/brainy_wren7010/n/nb50f89ad0a12"><span class="ch">標仕3章</span><span class="p">¥1,980</span><h3>土工事 施工計画書</h3><small>根切り・山留め・埋戻しの品質管理表（確認段階つき）</small></a>
+    <a href="https://note.com/brainy_wren7010/n/n84aacd4e155f"><span class="ch">標仕4章</span><span class="p">¥1,980</span><h3>地業工事 施工計画書</h3><small>既製杭・砂利・捨コンクリート地業の施工と試験</small></a>
+    <a href="https://note.com/brainy_wren7010/n/n89528a368be4"><span class="ch">標仕5章</span><span class="p">¥1,980</span><h3>鉄筋工事 施工計画書</h3><small>加工・組立・ガス圧接・機械式継手の検査</small></a>
+    <a href="https://note.com/brainy_wren7010/n/nb458c6362b33"><span class="ch">標仕6章</span><span class="p">¥1,980</span><h3>コンクリート工事 施工計画書</h3><small>調合・受入検査・打込み・養生・型枠の管理</small></a>
+    <a href="https://note.com/brainy_wren7010/n/ne47f46ff0f5f"><span class="ch">標仕7章</span><span class="p">¥1,980</span><h3>鉄骨工事 施工計画書</h3><small>高力ボルト・溶接・錆止め・耐火被覆の検査</small></a>
+    <a href="https://note.com/brainy_wren7010/n/n16955af8e20f"><span class="ch">標仕8章</span><span class="p">¥1,980</span><h3>ブロック・ALC・ECP工事 施工計画書</h3><small>ブロック帳壁・ALC外壁・押出成形セメント板</small></a>
+    <a href="https://note.com/brainy_wren7010/n/ncdd275f1ffac"><span class="ch">標仕9章</span><span class="p">¥1,980</span><h3>防水工事 施工計画書</h3><small>アスファルト防水・塗膜防水・シーリング</small></a>
+    <a href="https://note.com/brainy_wren7010/n/n682d3b0d8d04"><span class="ch">標仕10章</span><span class="p">¥1,980</span><h3>石工事 施工計画書</h3><small>外壁湿式・乾式、内壁空積、床・階段の石張り</small></a>
+    <a href="https://note.com/brainy_wren7010/n/nb3d51a68b04f"><span class="ch">標仕11章</span><span class="p">¥1,980</span><h3>タイル工事 施工計画書</h3><small>改良圧着張り・床モルタル張り・接着剤張り</small></a>
+    <a href="https://note.com/brainy_wren7010/n/n9960c15ffa70"><span class="ch">標仕12章</span><span class="p">¥1,980</span><h3>木工事 施工計画書</h3><small>床組・胴縁・額縁・建具枠・上がりがまち</small></a>
+    <a href="https://note.com/brainy_wren7010/n/ne4a850c27b58"><span class="ch">標仕13章</span><span class="p">¥1,980</span><h3>屋根及びとい工事 施工計画書</h3><small>折板葺・立て平葺・ルーフドレン・たてどい</small></a>
+    <a href="https://note.com/brainy_wren7010/n/n318835920cf4"><span class="ch">標仕14章</span><span class="p">¥1,980</span><h3>金属工事 施工計画書</h3><small>軽量鉄骨天井・壁下地、スパンドレル、笠木</small></a>
+    <a href="https://note.com/brainy_wren7010/n/nd190c0ad0b21"><span class="ch">標仕15章</span><span class="p">¥1,980</span><h3>左官工事 施工計画書</h3><small>床直均し・セルフレベリング・モルタル・仕上塗材</small></a>
+    <a href="https://note.com/brainy_wren7010/n/n984e400a5998"><span class="ch">標仕16章</span><span class="p">¥1,980</span><h3>建具工事 施工計画書</h3><small>アルミサッシ・鋼製扉・特定防火設備・ガラス</small></a>
+    <a href="https://note.com/brainy_wren7010/n/ne132e0d5c98e"><span class="ch">標仕17章</span><span class="p">¥1,980</span><h3>カーテンウォール工事 施工計画書</h3><small>メタルカーテンウォールの取付け精度と層間ふさぎ</small></a>
+    <a href="https://note.com/brainy_wren7010/n/n98ce2ef3df48"><span class="ch">標仕18章</span><span class="p">¥1,980</span><h3>塗装工事 施工計画書</h3><small>EP・SOP・DP・CL・UC、冬季施工の管理</small></a>
+    <a href="https://note.com/brainy_wren7010/n/nc826a3235618"><span class="ch">標仕19章</span><span class="p">¥1,980</span><h3>内装工事 施工計画書</h3><small>床シート・カーペット・フローリング・ボード・断熱</small></a>
+    <a href="https://note.com/brainy_wren7010/n/nb8a176aa7239"><span class="ch">標仕20章</span><span class="p">¥1,980</span><h3>ユニット及びその他の工事 施工計画書</h3><small>移動間仕切・トイレブース・手すり・間知ブロック</small></a>
+    <a href="https://note.com/brainy_wren7010/n/nbf07e656b9ad"><span class="ch">標仕21章</span><span class="p">¥1,980</span><h3>排水工事 施工計画書</h3><small>屋外雨水排水・桝・通水試験・側溝・縁石</small></a>
+    <a href="https://note.com/brainy_wren7010/n/n9891a7cca8b3"><span class="ch">標仕22章</span><span class="p">¥1,980</span><h3>舗装工事 施工計画書</h3><small>アスファルト・コンクリート・インターロッキング舗装</small></a>
+    <a href="https://note.com/brainy_wren7010/n/nc38c364c16cd"><span class="ch">標仕23章</span><span class="p">¥1,980</span><h3>植栽及び屋上緑化工事 施工計画書</h3><small>植栽基盤・植樹・芝張り・屋上緑化</small></a>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>使い方は3ステップ</h2>
+  <ol class="steps">
+    <li><b>note で購入してExcelをダウンロード</b><br>購入するとすぐに記事の中からダウンロードできます。改訂版も同じ記事から無料で取り直せます。</li>
+    <li><b>現場に合わない行を消す</b><br>考えられる記入例をすべて入れてあるので、書き足すより消すほうが早く終わります。</li>
+    <li><b>【　】を書き換えて、特記仕様書と照らし合わせる</b><br>工事名・数量・日付など現場で変わる値は【　】で囲んであります。最後に特記仕様書と監督職員の指示を優先して直します。</li>
+  </ol>
+</div></section>
+
+<section id="guide" class="guide"><div class="wrap">
+  <h2>施工計画書の書き方（公共建築工事）</h2>
+  <div class="cols">
+    <div>
+      <h3>総合施工計画書と工種別施工計画書のちがい</h3>
+      <p>総合施工計画書は、工事全体の進め方（体制・工程・仮設・安全・環境など）をまとめたものです。工種別施工計画書は、土工事・鉄筋工事・防水工事など工種ごとに、材料・施工方法・品質管理を具体的に書いたものです。標準仕様書では、工種別の計画書は品質計画・施工の具体的な計画と、一工程の施工の確認の方法などを書くことになっています。</p>
+      <h3>いつ出すか</h3>
+      <p>総合施工計画書は着工前、工種別施工計画書はその工種の施工の前に提出するのが一般的です。提出時期は発注者ごとに決まりがあるので、発注者の提出書類一覧で確認してください。</p>
+    </div>
+    <div>
+      <h3>監督職員に指摘されやすい5つの点</h3>
+      <div class="scroll"><table>
+        <tr><th>指摘</th><th>直し方</th></tr>
+        <tr><td>根拠がない</td><td>標仕の条項番号（例：標仕 3.2.3）を根拠欄に書く</td></tr>
+        <tr><td>数値が抜けている</td><td>締固め度・かぶり厚さ・養生日数などを数値で書く</td></tr>
+        <tr><td>確認の段階があいまい</td><td>承諾・確認・立会いの時期と方法を表にする</td></tr>
+        <tr><td>工程表と食い違う</td><td>施工方法の順番と工程表をそろえる</td></tr>
+        <tr><td>安全対策が一般論</td><td>作業主任者・特別教育・熱中症対策を作業ごとに書く</td></tr>
+      </table></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="faq" class="faq"><div class="wrap">
+  <h2>よくある質問</h2>
+  <details><summary>国・都道府県・市町村、どの発注者の工事でも使えますか？</summary><p>使えます。公共建築工事標準仕様書と全国共通の法令で作成しています。提出時期や様式名は発注者ごとに違うため、【　】の部分を発注者の提出書類一覧に合わせて書き換えてください。</p></details>
+  <details><summary>改修工事や土木工事のひな形はありますか？</summary><p>建築・新築（総合・工種別21本）と、建築物の解体工事を販売中です。改修工事の工種別版は準備中です。土木工事は対象外です。</p></details>
+  <details><summary>Googleスプレッドシートで開けますか？</summary><p>開けます。ただし行の高さや印刷範囲がずれる場合があるため、提出用の印刷はExcelをおすすめします。</p></details>
+  <details><summary>マクロは入っていますか？</summary><p>入っていません。Excel 2016 以降／Microsoft 365 で開けます。</p></details>
+  <details><summary>領収書は出ますか？</summary><p>note の購入履歴から領収書を発行できます。</p></details>
+</div></section>
+
+<footer><div class="wrap">
+  <p>現場書類工房｜公共建築工事の施工管理に携わる現役の技術者が作成しています。</p>
+  <p>記入例は架空の工事を想定したものです。実際の工事では特記仕様書と監督職員の指示を優先してください。法令・基準は改正されることがあります。</p>
+  <p>販売・決済は note株式会社のサービスを利用しています。特定商取引法に基づく表記は各購入ページをご確認ください。</p>
+</div></footer>
+</body>
+</html>
